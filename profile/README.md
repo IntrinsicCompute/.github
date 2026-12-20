@@ -1,6 +1,9 @@
 
 
+
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/IntrinsicCompute/.github/main/profile/intrinsic-compute-logo.png" alt="Intrinsic Compute" width="350">
 
 # INTRINSIC COMPUTE™
 
